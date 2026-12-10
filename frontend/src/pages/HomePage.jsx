@@ -72,7 +72,7 @@ export default function HomePage() {
         <div className="homepage__footer-team">
           <span className="homepage__footer-team-label">Construído por:</span>
           <a
-            href="https://www.linkedin.com/in/andreia-lima-4a8747168/"
+            href="https://www.linkedin.com/in/andreia-m-lima/"
             target="_blank"
             rel="noopener noreferrer"
           >
